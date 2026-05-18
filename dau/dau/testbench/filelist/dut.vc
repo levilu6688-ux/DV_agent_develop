@@ -1,0 +1,2 @@
+-f $PROJ_DIR/../neutron_v7/design/vc/dau/npu_dau_rtl.vc 
+-f $PROJ_DIR/../neutron_v7/design/vc/dau/npu_dau_top.vc

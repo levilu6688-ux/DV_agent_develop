@@ -1,0 +1,18 @@
+`ifndef __covergroup_list__
+`define __covergroup_list__
+
+`include "covergroup/cov_wrapper/cov_wrapper_base.sv"
+//`include "covergroup/cov_wrapper/dau_core_common_cfg_cov_wrapper.sv"
+//`include "covergroup/cov_wrapper/dau_core_padding_cfg_cov_wrapper.sv"
+//`include "covergroup/cov_wrapper/dau_core_trans_cfg_cov_wrapper.sv"
+//`include "covergroup/cov_wrapper/dau_core_topk_cfg_cov_wrapper.sv"
+//`include "covergroup/cov_wrapper/dmaocm_queue_cfg_cov_wrapper.sv"
+//`include "covergroup/cov_wrapper/dmaocm_start_cfg_cov_wrapper.sv"
+//`include "covergroup/cov_wrapper/npu_dmaocm_cfg_cov_wrapper.sv"
+//`include "covergroup/cov_wrapper/dau_core_start_cfg_cov_wrapper.sv"
+//`include "covergroup/cov_wrapper/npu_dau_core_cfg_cov_wrapper.sv"
+//`include "covergroup/cov_wrapper/npu_dau_cfg_cov_wrapper.sv"
+`include "covergroup/dau_cfg_coverage_collector.sv"
+
+`endif//__covergroup_list__
+
