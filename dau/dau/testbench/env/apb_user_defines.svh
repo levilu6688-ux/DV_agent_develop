@@ -1,1 +1,0 @@
-`define SVT_APB_MAX_DATA_WIDTH 32

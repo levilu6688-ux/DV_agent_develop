@@ -1,3 +1,0 @@
-`define SVT_APB_MAX_DATA_WIDTH 32
-//`define SVT_APB_IF_HOLD_TIME 1ns
-//`define SVT_APB_IF_SETUP_TIME 1ns
